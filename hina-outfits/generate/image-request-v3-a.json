@@ -1,0 +1,154 @@
+{
+ "requests": [
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fd5dd9ae7-fda6-4a20-b261-9b69c56c7b73.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=25e180c286c8da5c7eee5f613a64cdc6056d158a0d3db5355c8539a64bdff054&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_01_classic"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F7459ab1b-7ed7-4e50-9f7c-645c0f11dbf8.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074951Z&x-oss-expires=3600&x-oss-signature=322a418f18eba652852437cc66afc906e6121b0f6f3c0e41f0ed8395a11bb3f3&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_02_mcd"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ff3997cf5-a6ba-4829-b75a-a8050dbc0077.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074953Z&x-oss-expires=3600&x-oss-signature=3fa6c2e6910e2b6be0555db34d46c18cb4dd519b85bf788611e8f2dbf4f72c2c&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_03_kabukicho"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F8d5dbe5c-3e0b-41ae-94ad-1bbdc874c1d9.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074956Z&x-oss-expires=3600&x-oss-signature=27cdb256915927b5db094bef223de10be1c5b7176ce776e35057d038d64ff93a&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_04_yellow"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fa9185681-a753-40b3-9194-58ab71bac068.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074958Z&x-oss-expires=3600&x-oss-signature=4fc175aeb8923579d215b48b0be29f71b03cbb6aec716418f6572a5a6c3983e4&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_05_apron"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F0f434abb-f86e-49e9-91e1-d5492c3d5098.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T075001Z&x-oss-expires=3600&x-oss-signature=54aba57e5e2ae9c9a61cd0b24bbb3695f3fbca6ad69fddfc10594c095b26191a&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_06_home"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fda90c322-81d8-4592-bfba-bf6e153c6e68.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T075002Z&x-oss-expires=3600&x-oss-signature=6629e9e68a87060b3080783c2f286fe88a56fc06767d1925a168e0f39c1c83e2&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_07_wedding"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ff7a945c0-7808-4f74-8511-cf5749d57724.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T075005Z&x-oss-expires=3600&x-oss-signature=62997a3316491a3b7e08cf711fee8b7381b5ece5d55f578401560c66d786c214&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_08_asakusa"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F5cbcfdb3-f2f5-4a08-b60e-ec9f0f7b58f8.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T075007Z&x-oss-expires=3600&x-oss-signature=b46c25e3e27485c276a9291158e6cc60210258598b3fbad3fa7305920db34301&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_09_bus"
+  },
+  {
+   "prompt": "Edit Picture 1: make the girl's skin fair and light, matching the skin tone of the girl in Picture 2. Keep everything else in Picture 1 unchanged.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F06dc1b47-0c0e-425f-9c67-02b8622c0166.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T075009Z&x-oss-expires=3600&x-oss-signature=a869ab008ca677e9dd891538816ee480fed8dc645d3ed5a41eb26f9c0d44b56a&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6735c4b8-4e1c-49d6-ac96-f65c560de748.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T074948Z&x-oss-expires=3600&x-oss-signature=0c8296d39d399a206cf5844617b09dbd21ce4599297babb46464ebf937bafaf5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina3_10_yukata"
+  }
+ ]
+}

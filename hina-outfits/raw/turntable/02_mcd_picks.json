@@ -1,0 +1,228 @@
+{
+ "frames": 362,
+ "method": "dp-uniform-motion",
+ "segment_cost": {
+  "mean": 5.438,
+  "min": 4.616,
+  "max": 6.191,
+  "cv": 0.0632
+ },
+ "picks": [
+  {
+   "index": 0,
+   "frame": "f0000",
+   "target_deg": 0.0,
+   "theta_deg": 0.0
+  },
+  {
+   "index": 30,
+   "frame": "f0030",
+   "target_deg": 10.0,
+   "theta_deg": 10.0
+  },
+  {
+   "index": 43,
+   "frame": "f0043",
+   "target_deg": 20.0,
+   "theta_deg": 20.0
+  },
+  {
+   "index": 54,
+   "frame": "f0054",
+   "target_deg": 30.0,
+   "theta_deg": 30.0
+  },
+  {
+   "index": 65,
+   "frame": "f0065",
+   "target_deg": 40.0,
+   "theta_deg": 40.0
+  },
+  {
+   "index": 75,
+   "frame": "f0075",
+   "target_deg": 50.0,
+   "theta_deg": 50.0
+  },
+  {
+   "index": 87,
+   "frame": "f0087",
+   "target_deg": 60.0,
+   "theta_deg": 60.0
+  },
+  {
+   "index": 97,
+   "frame": "f0097",
+   "target_deg": 70.0,
+   "theta_deg": 70.0
+  },
+  {
+   "index": 106,
+   "frame": "f0106",
+   "target_deg": 80.0,
+   "theta_deg": 80.0
+  },
+  {
+   "index": 115,
+   "frame": "f0115",
+   "target_deg": 90.0,
+   "theta_deg": 90.0
+  },
+  {
+   "index": 123,
+   "frame": "f0123",
+   "target_deg": 100.0,
+   "theta_deg": 100.0
+  },
+  {
+   "index": 131,
+   "frame": "f0131",
+   "target_deg": 110.0,
+   "theta_deg": 110.0
+  },
+  {
+   "index": 138,
+   "frame": "f0138",
+   "target_deg": 120.0,
+   "theta_deg": 120.0
+  },
+  {
+   "index": 146,
+   "frame": "f0146",
+   "target_deg": 130.0,
+   "theta_deg": 130.0
+  },
+  {
+   "index": 155,
+   "frame": "f0155",
+   "target_deg": 140.0,
+   "theta_deg": 140.0
+  },
+  {
+   "index": 164,
+   "frame": "f0164",
+   "target_deg": 150.0,
+   "theta_deg": 150.0
+  },
+  {
+   "index": 176,
+   "frame": "f0176",
+   "target_deg": 160.0,
+   "theta_deg": 160.0
+  },
+  {
+   "index": 189,
+   "frame": "f0189",
+   "target_deg": 170.0,
+   "theta_deg": 170.0
+  },
+  {
+   "index": 199,
+   "frame": "f0199",
+   "target_deg": 180.0,
+   "theta_deg": 180.0
+  },
+  {
+   "index": 207,
+   "frame": "f0207",
+   "target_deg": 190.0,
+   "theta_deg": 190.0
+  },
+  {
+   "index": 215,
+   "frame": "f0215",
+   "target_deg": 200.0,
+   "theta_deg": 200.0
+  },
+  {
+   "index": 223,
+   "frame": "f0223",
+   "target_deg": 210.0,
+   "theta_deg": 210.0
+  },
+  {
+   "index": 230,
+   "frame": "f0230",
+   "target_deg": 220.0,
+   "theta_deg": 220.0
+  },
+  {
+   "index": 239,
+   "frame": "f0239",
+   "target_deg": 230.0,
+   "theta_deg": 230.0
+  },
+  {
+   "index": 246,
+   "frame": "f0246",
+   "target_deg": 240.0,
+   "theta_deg": 240.0
+  },
+  {
+   "index": 254,
+   "frame": "f0254",
+   "target_deg": 250.0,
+   "theta_deg": 250.0
+  },
+  {
+   "index": 262,
+   "frame": "f0262",
+   "target_deg": 260.0,
+   "theta_deg": 260.0
+  },
+  {
+   "index": 273,
+   "frame": "f0273",
+   "target_deg": 270.0,
+   "theta_deg": 270.0
+  },
+  {
+   "index": 282,
+   "frame": "f0282",
+   "target_deg": 280.0,
+   "theta_deg": 280.0
+  },
+  {
+   "index": 291,
+   "frame": "f0291",
+   "target_deg": 290.0,
+   "theta_deg": 290.0
+  },
+  {
+   "index": 302,
+   "frame": "f0302",
+   "target_deg": 300.0,
+   "theta_deg": 300.0
+  },
+  {
+   "index": 309,
+   "frame": "f0309",
+   "target_deg": 310.0,
+   "theta_deg": 310.0
+  },
+  {
+   "index": 313,
+   "frame": "f0313",
+   "target_deg": 320.0,
+   "theta_deg": 320.0
+  },
+  {
+   "index": 316,
+   "frame": "f0316",
+   "target_deg": 330.0,
+   "theta_deg": 330.0
+  },
+  {
+   "index": 323,
+   "frame": "f0323",
+   "target_deg": 340.0,
+   "theta_deg": 340.0
+  },
+  {
+   "index": 328,
+   "frame": "f0328",
+   "target_deg": 350.0,
+   "theta_deg": 350.0
+  }
+ ]
+}

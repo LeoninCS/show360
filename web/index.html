@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>天野阳菜的衣橱 · 360°</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <h1>天野阳菜的衣橱</h1>
+      <p id="brandSub">360° 转盘</p>
+    </div>
+    <nav class="chips" id="chips" aria-label="类别筛选"></nav>
+    <div class="tools">
+      <button type="button" class="tool" id="btnAuto" aria-pressed="false" title="空格">自动旋转</button>
+      <button type="button" class="tool" id="btnCompare" aria-pressed="false" title="C">对比</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <aside class="list-panel" aria-label="造型列表">
+      <ol class="list" id="list"></ol>
+    </aside>
+
+    <section class="stage" id="stage" aria-label="360° 查看器">
+      <div class="stage-bg" aria-hidden="true">
+        <i class="blob b1"></i><i class="blob b2"></i><i class="floor"></i>
+      </div>
+
+      <div class="viewers" id="viewers">
+        <div class="viewer" id="viewerA">
+          <div class="shadow" aria-hidden="true"></div>
+          <canvas role="img" aria-label="造型全身图"></canvas>
+          <span class="badge" aria-hidden="true">–</span>
+        </div>
+        <div class="viewer" id="viewerB" hidden>
+          <label class="viewer-pick"><span>对比</span><select id="compareSelect"></select></label>
+          <div class="shadow" aria-hidden="true"></div>
+          <canvas role="img" aria-label="对比造型全身图"></canvas>
+          <span class="badge" aria-hidden="true">–</span>
+        </div>
+      </div>
+
+      <div class="hud">
+        <span class="load-text" id="loadText">加载中…</span>
+        <div class="loadbar" aria-hidden="true"><i id="loadFill"></i></div>
+        <p class="hint">拖拽旋转 · 双击回正面 · 空格自动旋转 · ←/→ 切换造型</p>
+      </div>
+    </section>
+
+    <aside class="details" id="details" aria-live="polite"></aside>
+  </main>
+
+  <nav class="strip" id="strip" aria-label="造型缩略图"></nav>
+</div>
+<script src="outfits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

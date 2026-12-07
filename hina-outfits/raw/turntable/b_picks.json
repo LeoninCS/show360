@@ -1,0 +1,259 @@
+{
+ "frames": 362,
+ "anchors": [
+  {
+   "frame": 0,
+   "deg": 0.0
+  },
+  {
+   "frame": 111,
+   "deg": 90.0
+  },
+  {
+   "frame": 194,
+   "deg": 180.0
+  },
+  {
+   "frame": 278,
+   "deg": 270.0
+  },
+  {
+   "frame": 361,
+   "deg": 360.0
+  }
+ ],
+ "fit_coef": [
+  -0.0010022062700503498,
+  2.699723342930668e-06
+ ],
+ "anchor_fit_error_deg": [
+  0.0,
+  1.2,
+  -2.04,
+  1.42,
+  0.0
+ ],
+ "theta_monotonic": true,
+ "speed_deg_per_frame": {
+  "min": 0.637,
+  "max": 1.118
+ },
+ "picks": [
+  {
+   "index": 0,
+   "frame": "f0000",
+   "target_deg": 0.0,
+   "theta_deg": 0.0
+  },
+  {
+   "index": 15,
+   "frame": "f0015",
+   "target_deg": 10.0,
+   "theta_deg": 9.97
+  },
+  {
+   "index": 29,
+   "frame": "f0029",
+   "target_deg": 20.0,
+   "theta_deg": 20.02
+  },
+  {
+   "index": 42,
+   "frame": "f0042",
+   "target_deg": 30.0,
+   "theta_deg": 29.98
+  },
+  {
+   "index": 54,
+   "frame": "f0054",
+   "target_deg": 40.0,
+   "theta_deg": 39.65
+  },
+  {
+   "index": 66,
+   "frame": "f0066",
+   "target_deg": 50.0,
+   "theta_deg": 49.77
+  },
+  {
+   "index": 78,
+   "frame": "f0078",
+   "target_deg": 60.0,
+   "theta_deg": 60.31
+  },
+  {
+   "index": 89,
+   "frame": "f0089",
+   "target_deg": 70.0,
+   "theta_deg": 70.31
+  },
+  {
+   "index": 99,
+   "frame": "f0099",
+   "target_deg": 80.0,
+   "theta_deg": 79.66
+  },
+  {
+   "index": 110,
+   "frame": "f0110",
+   "target_deg": 90.0,
+   "theta_deg": 90.22
+  },
+  {
+   "index": 120,
+   "frame": "f0120",
+   "target_deg": 100.0,
+   "theta_deg": 100.05
+  },
+  {
+   "index": 130,
+   "frame": "f0130",
+   "target_deg": 110.0,
+   "theta_deg": 110.08
+  },
+  {
+   "index": 140,
+   "frame": "f0140",
+   "target_deg": 120.0,
+   "theta_deg": 120.3
+  },
+  {
+   "index": 149,
+   "frame": "f0149",
+   "target_deg": 130.0,
+   "theta_deg": 129.64
+  },
+  {
+   "index": 159,
+   "frame": "f0159",
+   "target_deg": 140.0,
+   "theta_deg": 140.16
+  },
+  {
+   "index": 168,
+   "frame": "f0168",
+   "target_deg": 150.0,
+   "theta_deg": 149.75
+  },
+  {
+   "index": 178,
+   "frame": "f0178",
+   "target_deg": 160.0,
+   "theta_deg": 160.51
+  },
+  {
+   "index": 187,
+   "frame": "f0187",
+   "target_deg": 170.0,
+   "theta_deg": 170.3
+  },
+  {
+   "index": 196,
+   "frame": "f0196",
+   "target_deg": 180.0,
+   "theta_deg": 180.16
+  },
+  {
+   "index": 205,
+   "frame": "f0205",
+   "target_deg": 190.0,
+   "theta_deg": 190.08
+  },
+  {
+   "index": 214,
+   "frame": "f0214",
+   "target_deg": 200.0,
+   "theta_deg": 200.05
+  },
+  {
+   "index": 223,
+   "frame": "f0223",
+   "target_deg": 210.0,
+   "theta_deg": 210.07
+  },
+  {
+   "index": 232,
+   "frame": "f0232",
+   "target_deg": 220.0,
+   "theta_deg": 220.11
+  },
+  {
+   "index": 241,
+   "frame": "f0241",
+   "target_deg": 230.0,
+   "theta_deg": 230.16
+  },
+  {
+   "index": 250,
+   "frame": "f0250",
+   "target_deg": 240.0,
+   "theta_deg": 240.23
+  },
+  {
+   "index": 259,
+   "frame": "f0259",
+   "target_deg": 250.0,
+   "theta_deg": 250.28
+  },
+  {
+   "index": 268,
+   "frame": "f0268",
+   "target_deg": 260.0,
+   "theta_deg": 260.31
+  },
+  {
+   "index": 277,
+   "frame": "f0277",
+   "target_deg": 270.0,
+   "theta_deg": 270.31
+  },
+  {
+   "index": 286,
+   "frame": "f0286",
+   "target_deg": 280.0,
+   "theta_deg": 280.27
+  },
+  {
+   "index": 295,
+   "frame": "f0295",
+   "target_deg": 290.0,
+   "theta_deg": 290.18
+  },
+  {
+   "index": 304,
+   "frame": "f0304",
+   "target_deg": 300.0,
+   "theta_deg": 300.01
+  },
+  {
+   "index": 313,
+   "frame": "f0313",
+   "target_deg": 310.0,
+   "theta_deg": 309.77
+  },
+  {
+   "index": 323,
+   "frame": "f0323",
+   "target_deg": 320.0,
+   "theta_deg": 320.51
+  },
+  {
+   "index": 332,
+   "frame": "f0332",
+   "target_deg": 330.0,
+   "theta_deg": 330.06
+  },
+  {
+   "index": 341,
+   "frame": "f0341",
+   "target_deg": 340.0,
+   "theta_deg": 339.5
+  },
+  {
+   "index": 351,
+   "frame": "f0351",
+   "target_deg": 350.0,
+   "theta_deg": 349.84
+  }
+ ]
+}

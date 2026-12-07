@@ -1,0 +1,76 @@
+{
+  "requests": [
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the everyday outfit shown on the large standing figure in Picture 2.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F673553ae-20c1-4580-bb85-dbf5038f2faf.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071809Z&x-oss-expires=3600&x-oss-signature=a7e973756390dbf0fbda3f8560f42accccae5395e6a54ee2ccf025256c378c49&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_01_everyday"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the raincoat outfit shown on the small standing figure at the lower left of Picture 2.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F673553ae-20c1-4580-bb85-dbf5038f2faf.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071809Z&x-oss-expires=3600&x-oss-signature=a7e973756390dbf0fbda3f8560f42accccae5395e6a54ee2ccf025256c378c49&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_02_raincoat"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the pink dress outfit shown on the small standing figure at the lower right of Picture 3.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fd330fb67-1501-4878-9ef4-26365d1475f3.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071810Z&x-oss-expires=3600&x-oss-signature=7fff955a3b0c4cc834a1770aa74d26b575a89e981a3fa31ee4a0917ca985af61&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_03_pinkdress"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the home outfit shown on the small standing figure at the bottom center of Picture 3.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fd330fb67-1501-4878-9ef4-26365d1475f3.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071810Z&x-oss-expires=3600&x-oss-signature=7fff955a3b0c4cc834a1770aa74d26b575a89e981a3fa31ee4a0917ca985af61&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_04_home"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the yukata shown on the standing figure at the lower left of Picture 3, including its hair ornament.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fd330fb67-1501-4878-9ef4-26365d1475f3.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071810Z&x-oss-expires=3600&x-oss-signature=7fff955a3b0c4cc834a1770aa74d26b575a89e981a3fa31ee4a0917ca985af61&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_05_yukata"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the work uniform shown in Picture 4, including its cap.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F635b4b0f-c27a-40e9-b39c-b85dcf95cfbb.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071810Z&x-oss-expires=3600&x-oss-signature=ec63f195e1407c3eb9d5f299854570e226eff51a4dcb3a61142053c6a02ab8c5&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_06_workuniform"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the school uniform shown in Picture 5, completed as a full outfit with a matching skirt.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fc1a99507-e230-4ef2-b238-64471dc73a6d.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071811Z&x-oss-expires=3600&x-oss-signature=86cdb4e0cf63c214afdf259793529e1daeb50f85482c19203209d5cb7cf02e54&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_07_schooluniform"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the dark red coat outfit shown on the small standing figure at the bottom center of Picture 2.",
+      "reference_images": [
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffd7b8ccf-01ab-45d5-91b0-d4e96903bafd.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071808Z&x-oss-expires=3600&x-oss-signature=b58b9f185d6a9b150a83696569b44a04100ef44e0b73bd7a297c92949541212c&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/png" },
+        { "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F673553ae-20c1-4580-bb85-dbf5038f2faf.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T071809Z&x-oss-expires=3600&x-oss-signature=a7e973756390dbf0fbda3f8560f42accccae5395e6a54ee2ccf025256c378c49&x-oss-signature-version=OSS4-HMAC-SHA256", "mime_type": "image/jpeg" }
+      ],
+      "aspect_ratio": "9:16",
+      "output_file": "hina_08_redcoat"
+    }
+  ]
+}

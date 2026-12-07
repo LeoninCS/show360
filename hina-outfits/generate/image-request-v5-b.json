@@ -1,0 +1,84 @@
+{
+  "requests": [
+    {
+      "prompt": "Edit Picture 1: make the girl's skin tone slightly lighter and fairer than the skin tone of the girl in Picture 2, a natural healthy light Asian skin tone with a warm undertone. Keep everything else in Picture 1 unchanged.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fdd66c3a7-8663-457a-a215-8b702746e479.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081535Z&x-oss-expires=3600&x-oss-signature=4816e13f11df8ed6dc004224337ad3354cb01ff7627c3c2c2b545a0acb040024&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        },
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fe63266af-8f70-4606-ba2e-1a9c016ee4fa.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081527Z&x-oss-expires=3600&x-oss-signature=26bf27a43f7b5a2547391aa4e3a0744d4a4245d1aaa8d2a8118abd8e55f8bd12&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "2K",
+      "output_file": "hina5_11_date"
+    },
+    {
+      "prompt": "Edit Picture 1: make the girl's skin tone slightly lighter and fairer than the skin tone of the girl in Picture 2, a natural healthy light Asian skin tone with a warm undertone. Keep everything else in Picture 1 unchanged.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F1b3b420d-3b7c-482b-89dc-04d199ee584f.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081536Z&x-oss-expires=3600&x-oss-signature=ed08cdf42d0196681c7df054688e95661b10c855a5fe00ec9822a620af7466c9&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        },
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fe63266af-8f70-4606-ba2e-1a9c016ee4fa.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081527Z&x-oss-expires=3600&x-oss-signature=26bf27a43f7b5a2547391aa4e3a0744d4a4245d1aaa8d2a8118abd8e55f8bd12&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "2K",
+      "output_file": "hina5_12_bluehoodie"
+    },
+    {
+      "prompt": "Edit Picture 1: make the girl's skin tone slightly lighter and fairer than the skin tone of the girl in Picture 2, a natural healthy light Asian skin tone with a warm undertone. Keep everything else in Picture 1 unchanged.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F8e6c8634-a3a1-45ee-96da-12028ba32134.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081536Z&x-oss-expires=3600&x-oss-signature=d171c52054ee4617d083b8fc0aaf1a0df9c5c4227af537499ff96f55509181ae&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        },
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fe63266af-8f70-4606-ba2e-1a9c016ee4fa.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081527Z&x-oss-expires=3600&x-oss-signature=26bf27a43f7b5a2547391aa4e3a0744d4a4245d1aaa8d2a8118abd8e55f8bd12&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "2K",
+      "output_file": "hina5_13_redraincoat"
+    },
+    {
+      "prompt": "Edit Picture 1: make the girl's skin tone slightly lighter and fairer than the skin tone of the girl in Picture 2, a natural healthy light Asian skin tone with a warm undertone. Keep everything else in Picture 1 unchanged.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F636a8fa9-cf3d-474f-9eab-3436ead26301.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081537Z&x-oss-expires=3600&x-oss-signature=dcb1a9db878efee32b0d9e61a5b430629e13ae58d955447ed12b23fca394eedf&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        },
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fe63266af-8f70-4606-ba2e-1a9c016ee4fa.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081527Z&x-oss-expires=3600&x-oss-signature=26bf27a43f7b5a2547391aa4e3a0744d4a4245d1aaa8d2a8118abd8e55f8bd12&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "2K",
+      "output_file": "hina5_14_bathrobe"
+    },
+    {
+      "prompt": "Edit Picture 1: make the girl's skin tone slightly lighter and fairer than the skin tone of the girl in Picture 2, a natural healthy light Asian skin tone with a warm undertone. Keep everything else in Picture 1 unchanged.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F6c4de4ab-9462-44b7-a53f-bcdd4d9e53f4.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081538Z&x-oss-expires=3600&x-oss-signature=77a51ba7a2421828dcf6acd85c54c123d0217c956e31b17316cc6b003ee74cd7&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        },
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fe63266af-8f70-4606-ba2e-1a9c016ee4fa.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T081527Z&x-oss-expires=3600&x-oss-signature=26bf27a43f7b5a2547391aa4e3a0744d4a4245d1aaa8d2a8118abd8e55f8bd12&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "2K",
+      "output_file": "hina5_15_uniform3y"
+    }
+  ]
+}

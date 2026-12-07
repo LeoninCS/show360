@@ -1,0 +1,82 @@
+{
+ "ref_00_stand.png": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffdae588e-e0cb-476a-a50b-3355260dacee.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073234Z&x-oss-expires=3600&x-oss-signature=fd137d735625dfd4848381090509990a8b1e3fd3b90e809668b21890481ea5de&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/png",
+  "expires_in_seconds": 3600
+ },
+ "ref_01_classic.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F207f70c3-8ad1-4776-87b4-049756690e14.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073235Z&x-oss-expires=3600&x-oss-signature=2db11aa94670bb874054d4134c7896662131c5016c387705d5a96fc69a125695&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_02_mcd.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F05d05b56-a11f-4943-af58-f119e3b02074.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073236Z&x-oss-expires=3600&x-oss-signature=61b211e28b7bdff40aa92df8f152a8bed7ca396b0db32d03eb132e3c4fd796eb&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_03_kabukicho.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F0a9dcb19-f80f-45a1-9fcd-3d6df36f11a8.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073236Z&x-oss-expires=3600&x-oss-signature=02462cd7cb794f8399665b324a693792cc75a34f1f767c7786d9cd177a53b064&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_04_yellow.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F8ea277e1-2f25-49e8-9a95-b4fa2241e92d.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073237Z&x-oss-expires=3600&x-oss-signature=e457f84cbb97957681becaa94e138792ff61cb2424b4800e1ce2a878386efd6f&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_05_apron.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffe1e051a-0480-418c-8d33-cd1d49b399db.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073238Z&x-oss-expires=3600&x-oss-signature=f869170705283fadfa45003b4c63478d1d7158e978be3d418b02d9f080def59a&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_06_home.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fc33d03fe-a414-4270-ae2f-af640d75d1cd.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073238Z&x-oss-expires=3600&x-oss-signature=e72dba36dbe3fec2c714a0a59e5346c72c6947ae9aaebe72430dbd010e7e8923&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_07_wedding.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F369924b2-0327-4ace-9c74-faeb3cf8c209.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073239Z&x-oss-expires=3600&x-oss-signature=bc23d8a12edc4d81b43e75dbe0c7708cdbe8991b50d414a17efc4d4661f78fe7&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_08_asakusa.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F14940d6e-9106-4472-8031-d5960eaa03f2.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073239Z&x-oss-expires=3600&x-oss-signature=9d4681167cbbd93e04f2732964a4aecf973849a340744fc5ea9a467c988a996d&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_09_bus.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F43aafea7-eacc-48f7-8294-6da5961cb3ae.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073240Z&x-oss-expires=3600&x-oss-signature=77a252c766ab991311fa4eedf6706d02cd1b4df294b47720308718263acd32bc&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_10_yukata.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F4ec58d6d-f637-45e5-9518-f3aac1026c43.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073241Z&x-oss-expires=3600&x-oss-signature=d2e1683bd5ea4f519023ff3b91b93e5e0dfa07efa69c54b579a72e0ea3820f17&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_11_date.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F29f6bb95-fc6e-47ba-8fd6-2fc482b12c3a.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073241Z&x-oss-expires=3600&x-oss-signature=4d68b4e593f4f774e94b51dfa86e21bc4922ca00ded71d308b9ddf74c51af8dd&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_12_bluehoodie.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F53fcc4fc-ae7a-4db7-852f-93dc50ee302e.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073242Z&x-oss-expires=3600&x-oss-signature=f40c9aeaa565ba2820271bc2bc72ce0aad93537e572876b67d8885a2c93923e6&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_13_redraincoat.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F1ae7ead5-8d7b-4793-9856-6940b9e998fc.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073242Z&x-oss-expires=3600&x-oss-signature=c78614b09cef320840c616b2ee61a4d5a1469595a125768d46f2cbf49e6ce5f5&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_14_bathrobe.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fbb7af8f2-55c4-445f-b45a-8a1999d7ab60.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073243Z&x-oss-expires=3600&x-oss-signature=d5ec7a888e6a9c659f4ec30f89103db4e1f611f5c40ca80512a5349ae1ad7d1f&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ },
+ "ref_15_uniform3y.jpg": {
+  "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fac60c510-52e1-460d-89df-a9aefe2c1af1.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073243Z&x-oss-expires=3600&x-oss-signature=5ff6d48be40e2cd2cc8b1deefbc3881f9c0b31ba5ad1495af70da77720029c78&x-oss-signature-version=OSS4-HMAC-SHA256",
+  "mime_type": "image/jpeg",
+  "expires_in_seconds": 3600
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "requests": [
+  {
+   "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the outfit from Picture 2: a light pink hooded zip-up jacket with white stripes on the sleeves worn open over a white V-neck T-shirt, blue denim shorts with rolled cuffs, light blue ankle socks and white sneakers with red accents.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffdae588e-e0cb-476a-a50b-3355260dacee.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073234Z&x-oss-expires=3600&x-oss-signature=fd137d735625dfd4848381090509990a8b1e3fd3b90e809668b21890481ea5de&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F29f6bb95-fc6e-47ba-8fd6-2fc482b12c3a.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073241Z&x-oss-expires=3600&x-oss-signature=4d68b4e593f4f774e94b51dfa86e21bc4922ca00ded71d308b9ddf74c51af8dd&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina2_11_date"
+  },
+  {
+   "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the outfit from Picture 2: an oversized slate-blue hoodie with white drawstrings, a watermelon-red top showing at the hem, blue denim shorts with rolled cuffs and bare feet.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffdae588e-e0cb-476a-a50b-3355260dacee.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073234Z&x-oss-expires=3600&x-oss-signature=fd137d735625dfd4848381090509990a8b1e3fd3b90e809668b21890481ea5de&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F53fcc4fc-ae7a-4db7-852f-93dc50ee302e.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073242Z&x-oss-expires=3600&x-oss-signature=f40c9aeaa565ba2820271bc2bc72ce0aad93537e572876b67d8885a2c93923e6&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina2_12_bluehoodie"
+  },
+  {
+   "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the outfit from Picture 2: a bright red hooded raincoat with a front zipper, two flap pockets and white drawstrings, and cream-white tall boots with brown cuffs and white lace bows.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffdae588e-e0cb-476a-a50b-3355260dacee.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073234Z&x-oss-expires=3600&x-oss-signature=fd137d735625dfd4848381090509990a8b1e3fd3b90e809668b21890481ea5de&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F1ae7ead5-8d7b-4793-9856-6940b9e998fc.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073242Z&x-oss-expires=3600&x-oss-signature=c78614b09cef320840c616b2ee61a4d5a1469595a125768d46f2cbf49e6ce5f5&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina2_13_redraincoat"
+  },
+  {
+   "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the outfit from Picture 2: a white terry-cloth bathrobe with a shawl collar, a tied belt and a patch pocket. Her hair is tied up under a pink shower cap.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffdae588e-e0cb-476a-a50b-3355260dacee.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073234Z&x-oss-expires=3600&x-oss-signature=fd137d735625dfd4848381090509990a8b1e3fd3b90e809668b21890481ea5de&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fbb7af8f2-55c4-445f-b45a-8a1999d7ab60.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073243Z&x-oss-expires=3600&x-oss-signature=d5ec7a888e6a9c659f4ec30f89103db4e1f611f5c40ca80512a5349ae1ad7d1f&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina2_14_bathrobe"
+  },
+  {
+   "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She stands naturally with her hands empty and relaxed at her sides, turned slightly toward the viewer, on a plain white background, with her whole figure visible from head to feet. She wears the outfit from Picture 2: a navy blue school blazer with gold buttons worn open over a white hoodie, a white shirt collar with a red striped bow tie, a red-and-yellow plaid pleated skirt, white knee-high socks and brown leather loafers.",
+   "reference_images": [
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Ffdae588e-e0cb-476a-a50b-3355260dacee.png?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073234Z&x-oss-expires=3600&x-oss-signature=fd137d735625dfd4848381090509990a8b1e3fd3b90e809668b21890481ea5de&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/png"
+    },
+    {
+     "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2Fac60c510-52e1-460d-89df-a9aefe2c1af1.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T073243Z&x-oss-expires=3600&x-oss-signature=5ff6d48be40e2cd2cc8b1deefbc3881f9c0b31ba5ad1495af70da77720029c78&x-oss-signature-version=OSS4-HMAC-SHA256",
+     "mime_type": "image/jpeg"
+    }
+   ],
+   "aspect_ratio": "9:16",
+   "output_file": "hina2_15_uniform3y"
+  }
+ ]
+}

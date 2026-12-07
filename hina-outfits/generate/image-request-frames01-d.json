@@ -1,0 +1,76 @@
+{
+  "requests": [
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She wears the same outfit and has the same hair, face and body proportions as in Picture 1. She is seen from a three-quarter view, her body and face turned 60° toward the left side of the image. She stands naturally with her hands empty and relaxed at her sides, on a plain white background, with her whole figure visible from head to feet, at the same size and position in the frame as in Picture 1.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F771b8510-71d3-41e6-90b2-cdbdeb0705af.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T082429Z&x-oss-expires=3600&x-oss-signature=01886f348e8ac15ee6282a045ee8fdb0b69b9ca30fd80329ab39caba3d718960&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "1K",
+      "output_file": "hina_01_classic_f30"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She wears the same outfit and has the same hair, face and body proportions as in Picture 1. She is seen from a three-quarter view, her body and face turned 50° toward the left side of the image. She stands naturally with her hands empty and relaxed at her sides, on a plain white background, with her whole figure visible from head to feet, at the same size and position in the frame as in Picture 1.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F771b8510-71d3-41e6-90b2-cdbdeb0705af.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T082429Z&x-oss-expires=3600&x-oss-signature=01886f348e8ac15ee6282a045ee8fdb0b69b9ca30fd80329ab39caba3d718960&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "1K",
+      "output_file": "hina_01_classic_f31"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She wears the same outfit and has the same hair, face and body proportions as in Picture 1. She is seen from a front three-quarter view, her body and face turned 40° toward the left side of the image. She stands naturally with her hands empty and relaxed at her sides, on a plain white background, with her whole figure visible from head to feet, at the same size and position in the frame as in Picture 1.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F771b8510-71d3-41e6-90b2-cdbdeb0705af.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T082429Z&x-oss-expires=3600&x-oss-signature=01886f348e8ac15ee6282a045ee8fdb0b69b9ca30fd80329ab39caba3d718960&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "1K",
+      "output_file": "hina_01_classic_f32"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She wears the same outfit and has the same hair, face and body proportions as in Picture 1. She is seen from a front three-quarter view, her body and face turned 30° toward the left side of the image. She stands naturally with her hands empty and relaxed at her sides, on a plain white background, with her whole figure visible from head to feet, at the same size and position in the frame as in Picture 1.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F771b8510-71d3-41e6-90b2-cdbdeb0705af.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T082429Z&x-oss-expires=3600&x-oss-signature=01886f348e8ac15ee6282a045ee8fdb0b69b9ca30fd80329ab39caba3d718960&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "1K",
+      "output_file": "hina_01_classic_f33"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She wears the same outfit and has the same hair, face and body proportions as in Picture 1. She is seen from a front view, her body and face turned 20° toward the left side of the image. She stands naturally with her hands empty and relaxed at her sides, on a plain white background, with her whole figure visible from head to feet, at the same size and position in the frame as in Picture 1.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F771b8510-71d3-41e6-90b2-cdbdeb0705af.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T082429Z&x-oss-expires=3600&x-oss-signature=01886f348e8ac15ee6282a045ee8fdb0b69b9ca30fd80329ab39caba3d718960&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "1K",
+      "output_file": "hina_01_classic_f34"
+    },
+    {
+      "prompt": "Full-body character illustration of the girl from Picture 1, drawn in the same clean anime line art and flat coloring style as Picture 1. She wears the same outfit and has the same hair, face and body proportions as in Picture 1. She is seen from a front view, her body and face turned 10° toward the left side of the image. She stands naturally with her hands empty and relaxed at her sides, on a plain white background, with her whole figure visible from head to feet, at the same size and position in the frame as in Picture 1.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-04%2F771b8510-71d3-41e6-90b2-cdbdeb0705af.jpg?x-oss-credential=LTAI5tKjcNxbSxktvpFqdYgH%2F20261204%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261204T082429Z&x-oss-expires=3600&x-oss-signature=01886f348e8ac15ee6282a045ee8fdb0b69b9ca30fd80329ab39caba3d718960&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/jpeg"
+        }
+      ],
+      "aspect_ratio": "9:16",
+      "area": "1K",
+      "output_file": "hina_01_classic_f35"
+    }
+  ]
+}

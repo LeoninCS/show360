@@ -1,0 +1,9 @@
+# 本地缓存：Chrome 录制 profile、h3 查询缓存
+.tmp/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
